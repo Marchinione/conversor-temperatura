@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversor de Temperatura</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Conversor de Temperatura</h1>
+    <form id="formulario">
+      <label for="celsius">Temperatura em Celsius (°C)</label>
+      <div class="linha">
+        <input id="celsius" name="celsius" type="number" step="any" placeholder="Ex.: 25" required>
+        <button type="submit">Converter</button>
+      </div>
+    </form>
+    <section aria-live="polite">
+      <p>Fahrenheit: <strong id="fahrenheit">—</strong></p>
+      <p>Kelvin: <strong id="kelvin">—</strong></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
